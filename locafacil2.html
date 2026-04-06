@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<!-- saved from url=(0059)https://computacao-aplicada.github.io/scraping/pagina2.html -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LocaFácil — página 2 de resultados</title>
+  <meta name="description" content="Site fictício para atividade de web scraping com anúncios de locação.">
+  <meta name="robots" content="index,follow">
+  <style>
+:root{
+  --bg:#f5f7fb; --card:#fff; --text:#1f2937; --muted:#6b7280;
+  --line:#e5e7eb; --primary:#0f766e; --secondary:#155e75; --accent:#d97706;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.45}
+a{color:inherit;text-decoration:none}
+.container{max-width:1180px;margin:0 auto;padding:24px}
+.hero{background:linear-gradient(135deg,#0f766e,#155e75);color:#fff;padding:32px 24px}
+.hero h1{margin:0 0 8px;font-size:2rem}
+.hero p{max-width:760px;margin:0;opacity:.95}
+.topnav{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.topnav a{background:rgba(255,255,255,.14);padding:10px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.15)}
+.toolbar,.summary-box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:22px 0}
+.toolbar-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.filter-chip{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fbfdff}
+.page-title{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.page-title h2{margin:0}
+.results-note{color:var(--muted);font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+.listing-card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 8px 24px rgba(15,23,42,.04)}
+.listing-card:hover{transform:translateY(-2px);transition:.15s ease}
+.listing-media{background:linear-gradient(135deg,#dbeafe,#e0f2fe);padding:14px;position:relative;min-height:86px}
+.listing-thumb{font-weight:700;color:var(--secondary)}
+.listing-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.badge{font-size:.75rem;padding:5px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:.03em}
+.badge.pet{background:#dcfce7;color:#166534}
+.badge.furnished{background:#ede9fe;color:#5b21b6}
+.badge.premium{background:#ffedd5;color:#9a3412}
+.listing-code{position:absolute;right:14px;bottom:12px;color:var(--muted);font-size:.8rem}
+.listing-content{padding:16px}
+.listing-price{font-weight:800;font-size:1.2rem;color:var(--primary);margin-bottom:8px}
+.listing-price.alt{font-size:1.15rem}
+.listing-title{font-size:1.05rem;margin:0 0 8px;min-height:2.8em}
+.listing-address{display:flex;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:.95rem;margin-bottom:10px}
+.neighborhood::after{content:"•";margin-left:8px}
+.listing-summary,.listing-summary-box p{color:#374151;font-size:.95rem;margin:0 0 12px;white-space:pre-line}
+.listing-specs{list-style:none;margin:0 0 12px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.spec{background:#f8fafc;border:1px solid #eef2f7;border-radius:12px;padding:10px}
+.spec-label{display:block;color:var(--muted);font-size:.8rem}
+.spec-value{font-weight:700}
+.listing-fees{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.fee{background:#f9fafb;border:1px dashed #d1d5db;padding:6px 8px;border-radius:10px;font-size:.88rem}
+.listing-meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.82rem;color:var(--muted)}
+.pagination{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:28px 0 8px}
+.pagination a,.pagination span{padding:10px 14px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.pagination .current{background:#e0f2fe;color:#0c4a6e;font-weight:700}
+.footer{color:var(--muted);font-size:.9rem;padding:24px 0 40px}
+.summary-table{width:100%;border-collapse:collapse;margin-top:12px}
+.summary-table th,.summary-table td{border:1px solid var(--line);padding:10px;text-align:left}
+.callout{background:#fff7ed;border:1px solid #fed7aa;padding:14px;border-radius:14px;margin-top:16px}
+small.kicker{display:block;color:#d1fae5;text-transform:uppercase;letter-spacing:.08em;font-weight:700;margin-bottom:6px}
+@media (max-width:640px){
+  .hero h1{font-size:1.65rem}
+  .listing-specs{grid-template-columns:1fr 1fr}
+  .container{padding:18px}
+}
+</style>
+<style type="text/css" id="operaUserStyle"></style><style type="text/css"></style></head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <small class="kicker">Exercício acadêmico de scraping</small>
+      <h1>LocaFácil — página 2 de resultados</h1>
+      <p>Segunda página de resultados com mais anúncios e algumas inconsistências adicionais.</p>
+      <nav class="topnav">
+        <a href="https://computacao-aplicada.github.io/scraping/index.html">Início</a>
+        <a href="https://computacao-aplicada.github.io/scraping/pagina1.html">Resultados — página 1</a>
+        <a href="https://computacao-aplicada.github.io/scraping/pagina2.html">Resultados — página 2</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    
+    <section class="toolbar">
+      <div class="page-title">
+        <div>
+          <h2>Resultados de locação — página 2</h2>
+          <p class="results-note">Exibindo 25 anúncios. Alguns cards possuem campos ausentes ou formatos variados.</p>
+        </div>
+        <div class="results-note">Ordenação exibida: mais recentes primeiro</div>
+      </div>
+      <div class="toolbar-grid" style="margin-top:14px">
+        <div class="filter-chip"><strong>Filtro atual</strong><br>Locação</div>
+        <div class="filter-chip"><strong>Faixa de preço</strong><br>R$ 850 até R$ 99.999</div>
+        <div class="filter-chip"><strong>Tipos mistos</strong><br>Apartamento, casa, studio, sala comercial...</div>
+        <div class="filter-chip"><strong>Observação</strong><br>Nem todo anúncio tem condomínio, IPTU ou preço preenchidos</div>
+      </div>
+    </section>
+    <section class="grid">
+      
+    <article class="listing-card" data-code="LOC1026" data-tipo="sobrado" data-created="2026-03-12" data-price="1100" data-area="110" id="LOC1026">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1026">
+        <div class="listing-media">
+          <div class="listing-thumb">Sobrado</div>
+          <div class="listing-tags"></div>
+          <span class="listing-code">Código: LOC1026</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 1.100,00</div>
+          <h2 class="listing-title">Sobrado com quintal privativo</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Centro Cívico</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <p class="listing-summary">Imóvel com alguns dados sujeitos à confirmação no momento da visita.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">110 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">0</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">1</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">1</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 450,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 95,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Norte Imóveis</span>
+            <time datetime="2026-03-12">Publicado em 2026-03-12</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1027" data-tipo="apartamento" data-created="2026-03-13" data-price="1600" data-area="135" id="LOC1027">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1027">
+        <div class="listing-media">
+          <div class="listing-thumb">Apartamento</div>
+          <div class="listing-tags"><span class="badge pet">aceita pet</span></div>
+          <span class="listing-code">Código: LOC1027</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 1.600,00</div>
+          <h2 class="listing-title">Apartamento em rua tranquila</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Jardim Quebec</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <div class="listing-summary-box"><p class="listing-summary">Ótima localização.
+Próximo de padaria e ponto de ônibus.</p></div>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">135 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">1</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">2</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">0</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 320,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 60,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Pinho Negócios</span>
+            <time datetime="2026-03-13">Publicado em 2026-03-13</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1028" data-tipo="apartamento" data-created="2026-03-14" data-price="3900" data-area="55" id="LOC1028">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1028">
+        <div class="listing-media">
+          <div class="listing-thumb">Apartamento</div>
+          <div class="listing-tags"><span class="badge pet">aceita pet</span>
+<span class="badge furnished">mobiliado</span>
+<span class="badge premium">premium</span></div>
+          <span class="listing-code">Código: LOC1028</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price alt"><strong class="valor">R$ 3.900,00</strong></div>
+          <h2 class="listing-title">Apartamento semimobiliado</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Gleba  Palhano</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <p class="listing-summary">Imóvel com alguns dados sujeitos à confirmação no momento da visita.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">55 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">2</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">3</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">0</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 320,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 150,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Vértice Imobiliária</span>
+            <time datetime="2026-03-14">Publicado em 2026-03-14</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1029" data-tipo="casa" data-created="2026-03-01" data-price="5900" data-area="110" id="LOC1029">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1029">
+        <div class="listing-media">
+          <div class="listing-thumb">Casa</div>
+          <div class="listing-tags"><span class="badge pet">aceita pet</span>
+<span class="badge premium">premium</span></div>
+          <span class="listing-code">Código: LOC1029</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 5.900,00</div>
+          <h2 class="listing-title">Casa com móveis planejados</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Centro Cívico</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <p class="listing-summary">Opção interessante para quem busca praticidade no dia a dia e deslocamento fácil.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">110 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">1</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">3</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">1</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 240,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 75,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Norte Imóveis</span>
+            <time datetime="2026-03-01">Publicado em 2026-03-01</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1030" data-tipo="sala-comercial" data-created="2026-03-02" data-area="135" id="LOC1030">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1030">
+        <div class="listing-media">
+          <div class="listing-thumb">Sala Comercial</div>
+          <div class="listing-tags"><span class="badge pet">aceita pet</span></div>
+          <span class="listing-code">Código: LOC1030</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">1.250,00</div>
+          <h2 class="listing-title">Sala comercial recém-reformado</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Pinheiros</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <p class="listing-summary">Imóvel com boa circulação de ar, acesso rápido ao comércio local e planta funcional.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">135 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">4</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">1</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">1</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 620,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 75,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Pinho Negócios</span>
+            <time datetime="2026-03-02">Publicado em 2026-03-02</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1031" data-tipo="studio" data-created="2026-03-03" data-price="2900" data-area="60" id="LOC1031">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1031">
+        <div class="listing-media">
+          <div class="listing-thumb">Studio</div>
+          <div class="listing-tags"><span class="badge furnished">mobiliado</span></div>
+          <span class="listing-code">Código: LOC1031</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 2.900,00</div>
+          <h2 class="listing-title">Studio com sacada e boa iluminação</h2>
+          <div class="listing-address">
+            <span class="neighborhood"></span>
+<span class="city">Cambé/PR</span>
+          </div>
+          <p class="listing-summary">Imóvel com boa circulação de ar, acesso rápido ao comércio local e planta funcional.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">60 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">3</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">3</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">2</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 620,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 120,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Pinho Negócios</span>
+            <time datetime="2026-03-03">Publicado em 2026-03-03</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1032" data-tipo="apartamento" data-created="2026-03-04" data-price="1600" data-area="110" id="LOC1032">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1032">
+        <div class="listing-media">
+          <div class="listing-thumb">Apartamento</div>
+          <div class="listing-tags"><span class="badge pet">aceita pet</span></div>
+          <span class="listing-code">Código: LOC1032</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 1.600,00</div>
+          <h2 class="listing-title">Kitnet ideal para estudantes </h2>
+          <div class="listing-address">
+            <span class="neighborhood">Jd. Quebec</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">110 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">3</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">1</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">2</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 240,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 45,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Norte Imóveis</span>
+            <time datetime="2026-03-04">Publicado em 2026-03-04</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1033" data-tipo="sobrado" data-created="2026-03-05" data-price="2900" data-area="32" id="LOC1033">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1033">
+        <div class="listing-media">
+          <div class="listing-thumb">Sobrado</div>
+          <div class="listing-tags"></div>
+          <span class="listing-code">Código: LOC1033</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 2.900,00</div>
+          <h2 class="listing-title">Sobrado com 2 entradas</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Centro Cívico</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <p class="listing-summary">Imóvel com boa circulação de ar, acesso rápido ao comércio local e planta funcional.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">32 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">2</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">1</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">1</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 180,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 120,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Aurora Locações</span>
+            <time datetime="2026-03-05">Publicado em 2026-03-05</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1034" data-tipo="studio" data-created="2026-03-06" data-price="1800" data-area="84" id="LOC1034">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1034">
+        <div class="listing-media">
+          <div class="listing-thumb">Studio</div>
+          <div class="listing-tags"></div>
+          <span class="listing-code">Código: LOC1034</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 1.800,00</div>
+          <h2 class="listing-title">Studio semimobiliado</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Jd Aeroporto</span>
+<span class="city">Ibiporã/PR</span>
+          </div>
+          <p class="listing-summary">Unidade com perfil versátil, adequada para moradia ou uso misto, conforme zoneamento.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">84 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">?</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">1</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">1</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 450,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 60,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Norte Imóveis</span>
+            <time datetime="2026-03-06">Publicado em 2026-03-06</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1035" data-tipo="studio" data-created="2026-03-07" data-price="0" data-area="78" id="LOC1035">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1035">
+        <div class="listing-media">
+          <div class="listing-thumb">Studio</div>
+          <div class="listing-tags"><span class="badge pet">aceita pet</span></div>
+          <span class="listing-code">Código: LOC1035</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price alt"><strong class="valor">R$ 0,00</strong></div>
+          <h2 class="listing-title">Studio perto da UEL</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Jardim Universitário</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <p class="listing-summary">Anúncio com informações parcialmente preenchidas pela imobiliária. Verifique os detalhes.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">78 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">3</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">4</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">2</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 180,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 210,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Vértice Imobiliária</span>
+            <time datetime="2026-03-07">Publicado em 2026-03-07</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1036" data-tipo="sobrado" data-created="2026-03-08" data-price="1250" data-area="110" id="LOC1036">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1036">
+        <div class="listing-media">
+          <div class="listing-thumb">Sobrado</div>
+          <div class="listing-tags"><span class="badge pet">aceita pet</span>
+<span class="badge furnished">mobiliado</span></div>
+          <span class="listing-code">Código: LOC1036</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 1.250,00</div>
+          <h2 class="listing-title">Sobrado recém-reformado</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Jardim Quebec</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <div class="listing-summary-box"><p class="listing-summary">Opção interessante para quem busca praticidade no dia a dia e deslocamento fácil.</p></div>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">110 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">3</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">1</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">3</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ --</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ --</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Norte Imóveis</span>
+            <time datetime="2026-03-08">Publicado em 2026-03-08</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1037" data-tipo="casa" data-created="2026-03-09" data-price="2900" data-area="180" id="LOC1037">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1037">
+        <div class="listing-media">
+          <div class="listing-thumb">Casa</div>
+          <div class="listing-tags"></div>
+          <span class="listing-code">Código: LOC1037</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 2.900,00</div>
+          <h2 class="listing-title">Casa com vista livre</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Jardim do Sol</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <p class="listing-summary">Imóvel com alguns dados sujeitos à confirmação no momento da visita.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">180 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">1</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">2</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">1</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 320,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 75,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Aurora Locações</span>
+            <time datetime="2026-03-09">Publicado em 2026-03-09</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1038" data-tipo="casa" data-created="2026-03-10" data-price="5900" data-area="110" id="LOC1038">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1038">
+        <div class="listing-media">
+          <div class="listing-thumb">Casa</div>
+          <div class="listing-tags"><span class="badge furnished">mobiliado</span>
+<span class="badge premium">premium</span></div>
+          <span class="listing-code">Código: LOC1038</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 5.900,00</div>
+          <h2 class="listing-title">Sobrado em rua tranquila - fundos</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Aurora</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <p class="listing-summary">Opção interessante para quem busca praticidade no dia a dia e deslocamento fácil.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">110 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">0</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">4</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">3</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 0,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 150,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Vértice Imobiliária</span>
+            <time datetime="2026-03-10">Publicado em 2026-03-10</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1039" data-tipo="apartamento" data-created="2026-03-11" data-price="2600" data-area="72" id="LOC1039">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1039">
+        <div class="listing-media">
+          <div class="listing-thumb">Apartamento</div>
+          <div class="listing-tags"></div>
+          <span class="listing-code">Código: LOC1039</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 2.600,00</div>
+          <h2 class="listing-title">Apartamento semimobiliado</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Boa Vista</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <p class="listing-summary">Imóvel com alguns dados sujeitos à confirmação no momento da visita.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">72 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">4</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">3</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">2</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 180,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 210,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Vértice Imobiliária</span>
+            <time datetime="2026-03-11">Publicado em 2026-03-11</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1040" data-tipo="sobrado" data-created="2026-03-12" data-area="135" id="LOC1040">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1040">
+        <div class="listing-media">
+          <div class="listing-thumb">Sobrado</div>
+          <div class="listing-tags"></div>
+          <span class="listing-code">Código: LOC1040</span>
+        </div>
+        <div class="listing-content">
+          
+          <h2 class="listing-title">Sobrado com 2 entradas</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Boa Vista</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <p class="listing-summary">Opção interessante para quem busca praticidade no dia a dia e deslocamento fácil.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">135 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">2</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">4</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">0</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 180,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 210,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Norte Imóveis</span>
+            <time datetime="2026-03-12">Publicado em 2026-03-12</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1041" data-tipo="sobrado" data-created="2026-03-13" data-price="2350" data-area="180" id="LOC1041">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1041">
+        <div class="listing-media">
+          <div class="listing-thumb">Sobrado</div>
+          <div class="listing-tags"><span class="badge furnished">mobiliado</span></div>
+          <span class="listing-code">Código: LOC1041</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 2.350,00</div>
+          <h2 class="listing-title">Sobrado com quintal privativo</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Centro Cívico</span>
+<span class="city">Ibiporã/PR</span>
+          </div>
+          <p class="listing-summary">Opção interessante para quem busca praticidade no dia a dia e deslocamento fácil.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">180 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">2</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">1</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">1</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 0,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 60,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Vértice Imobiliária</span>
+            <time datetime="2026-03-13">Publicado em 2026-03-13</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1042" data-tipo="apartamento" data-created="2026-03-14" data-price="850" data-area="60" id="LOC1042">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1042">
+        <div class="listing-media">
+          <div class="listing-thumb">Apartamento</div>
+          <div class="listing-tags"><span class="badge pet">aceita pet</span></div>
+          <span class="listing-code">Código: LOC1042</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price alt"><strong class="valor">R$ 850,00</strong></div>
+          <h2 class="listing-title">Apartamento em rua tranquila</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Centro Cívico</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <p class="listing-summary">Unidade com perfil versátil, adequada para moradia ou uso misto, conforme zoneamento.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">60 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">3</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">2</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">1</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 120,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 150,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Aurora Locações</span>
+            <time datetime="2026-03-14">Publicado em 2026-03-14</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1043" data-tipo="apartamento" data-created="2026-03-01" data-price="2350" data-area="180" id="LOC1043">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1043">
+        <div class="listing-media">
+          <div class="listing-thumb">Apartamento</div>
+          <div class="listing-tags"></div>
+          <span class="listing-code">Código: LOC1043</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 2.350,00</div>
+          <h2 class="listing-title">Apartamento perto da UEL</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Parque das Flores</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">180 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">3</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">4</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">3</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 450,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 75,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Aurora Locações</span>
+            <time datetime="2026-03-01">Publicado em 2026-03-01</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1044" data-tipo="apartamento" data-created="2026-03-02" data-area="135" id="LOC1044">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1044">
+        <div class="listing-media">
+          <div class="listing-thumb">Apartamento</div>
+          <div class="listing-tags"><span class="badge pet">aceita pet</span>
+<span class="badge furnished">mobiliado</span></div>
+          <span class="listing-code">Código: LOC1044</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 2.300 / mês</div>
+          <h2 class="listing-title">Apartamento em rua tranquila</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Jd Aeroporto</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <p class="listing-summary">Unidade com perfil versátil, adequada para moradia ou uso misto, conforme zoneamento.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">135 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">3</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">3</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">0</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 180,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 0,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Aurora Locações</span>
+            <time datetime="2026-03-02">Publicado em 2026-03-02</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1045" data-tipo="casa" data-created="2026-03-03" data-area="55" id="LOC1045">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1045">
+        <div class="listing-media">
+          <div class="listing-thumb">Casa</div>
+          <div class="listing-tags"></div>
+          <span class="listing-code">Código: LOC1045</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">sob consulta</div>
+          <h2 class="listing-title">Casa ideal para estudantes</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Boa Vista</span>
+<span class="city">Cambé/PR</span>
+          </div>
+          <div class="listing-summary-box"><p class="listing-summary">Anúncio com informações parcialmente preenchidas pela imobiliária. Verifique os detalhes.</p></div>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">55 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">0</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">1</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 240,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 120,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Pinho Negócios</span>
+            <time datetime="2026-03-03">Publicado em 2026-03-03</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1046" data-tipo="apartamento" data-created="2026-03-04" data-price="980" data-area="84" id="LOC1046">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1046">
+        <div class="listing-media">
+          <div class="listing-thumb">Apartamento</div>
+          <div class="listing-tags"><span class="badge pet">aceita pet</span>
+<span class="badge furnished">mobiliado</span></div>
+          <span class="listing-code">Código: LOC1046</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 980,00</div>
+          <h2 class="listing-title">Studio perto da UEL</h2>
+          <div class="listing-address">
+            <span class="city">Londrina/PR</span>
+          </div>
+          <p class="listing-summary">Imóvel com boa circulação de ar, acesso rápido ao comércio local e planta funcional.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">84 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">0</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">1</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">0</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 620,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 0,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Norte Imóveis</span>
+            <time datetime="2026-03-04">Publicado em 2026-03-04</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1047" data-tipo="kitnet" data-created="2026-03-05" data-price="4700" data-area="32" id="LOC1047">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1047">
+        <div class="listing-media">
+          <div class="listing-thumb">Kitnet</div>
+          <div class="listing-tags"><span class="badge furnished">mobiliado</span>
+<span class="badge premium">premium</span></div>
+          <span class="listing-code">Código: LOC1047</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 4.700,00</div>
+          <h2 class="listing-title">Kitnet com vista livre</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Aurora</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <p class="listing-summary">Ambientes bem distribuídos, com manutenção recente e documentação em ordem.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">32 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">1</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">2</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">2</span></li>
+          </ul>
+          <div class="listing-fees">
+            
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Norte Imóveis</span>
+            <time datetime="2026-03-05">Publicado em 2026-03-05</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1048" data-tipo="casa" data-created="2026-03-06" data-price="5900" data-area="84" id="LOC1048">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1048">
+        <div class="listing-media">
+          <div class="listing-thumb">Casa</div>
+          <div class="listing-tags"><span class="badge pet">aceita pet</span>
+<span class="badge furnished">mobiliado</span>
+<span class="badge premium">premium</span></div>
+          <span class="listing-code">Código: LOC1048</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 5.900,00</div>
+          <h2 class="listing-title">Casa com vista livre</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Jardim Universitário</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <p class="listing-summary">Anuncio com acentuação inconsistente: localizaçao privilegiada.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">84 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">0</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">1</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">2</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 240,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 150,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Norte Imóveis</span>
+            <time datetime="2026-03-06">Publicado em 2026-03-06</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1024" data-tipo="sobrado" data-created="2026-03-07" data-price="850" data-area="110" id="LOC1024">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1024">
+        <div class="listing-media">
+          <div class="listing-thumb">Sobrado</div>
+          <div class="listing-tags"><span class="badge pet">aceita pet</span></div>
+          <span class="listing-code">Código: LOC1024</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price alt"><strong class="valor">R$ 850,00</strong></div>
+          <h2 class="listing-title">Apartamento com móveis planejados</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Aurora</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <p class="listing-summary">Ambientes bem distribuídos, com manutenção recente e documentação em ordem.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">110 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">1</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">4</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">2</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 180,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 150,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Norte Imóveis</span>
+            <time datetime="2026-03-07">Publicado em 2026-03-07</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+
+    <article class="listing-card" data-code="LOC1049A" data-tipo="sala-comercial" data-created="2026-03-08" data-price="2100" data-area="180" id="LOC1049A">
+      <a class="listing-link" href="https://computacao-aplicada.github.io/scraping/pagina2.html#LOC1049A">
+        <div class="listing-media">
+          <div class="listing-thumb">Sala Comercial</div>
+          <div class="listing-tags"></div>
+          <span class="listing-code">Código: LOC1049A</span>
+        </div>
+        <div class="listing-content">
+          <div class="listing-price">R$ 2.100,00</div>
+          <h2 class="listing-title">Sala comercial em rua tranquila</h2>
+          <div class="listing-address">
+            <span class="neighborhood">Aurora</span>
+<span class="city">Londrina/PR</span>
+          </div>
+          <p class="listing-summary">Cadastro revisado recentemente.</p>
+          <ul class="listing-specs">
+            <li class="spec area"><span class="spec-label">Área</span><span class="spec-value">180 m²</span></li>
+<li class="spec dorms"><span class="spec-label">Quartos</span><span class="spec-value">3</span></li>
+<li class="spec baths"><span class="spec-label">Banheiros</span><span class="spec-value">1</span></li>
+<li class="spec vagas"><span class="spec-label">Vagas</span><span class="spec-value">2</span></li>
+          </ul>
+          <div class="listing-fees">
+            <span class="fee condo">Condomínio: <strong>R$ 240,00</strong></span>
+<span class="fee iptu">IPTU: <strong>R$ 60,00</strong></span>
+          </div>
+          <div class="listing-meta">
+            <span class="broker">Aurora Locações</span>
+            <time datetime="2026-03-08">Publicado em 2026-03-08</time>
+          </div>
+        </div>
+      </a>
+    </article>
+    
+    </section>
+    
+    
+    <div class="pagination">
+      <a href="https://computacao-aplicada.github.io/scraping/index.html">Home</a>
+      <a href="https://computacao-aplicada.github.io/scraping/pagina1.html">Página 1</a>
+      <span class="current">Página 2</span>
+    </div>
+    
+    <div class="footer">Conteúdo fictício criado para fins didáticos. Alguns anúncios possuem dados faltantes, inconsistentes ou formatos diferentes de propósito.</div>
+  </main>
+
+
+</body></html>
